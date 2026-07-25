@@ -36,6 +36,11 @@ employee_data_analysis_system/
 ├── requirements.txt
 ├── README.md
 └── Charts/
+<img width="667" height="626" alt="PieChart" src="https://github.com/user-attachments/assets/adcc1dd7-715d-4d87-8836-1de0782d07ee" />
+<img width="857" height="677" alt="LineChart" src="https://github.com/user-attachments/assets/9c88ca85-45f7-4e23-a892-da76d4beb01b" />
+<img width="663" height="540" alt="Histogram" src="https://github.com/user-attachments/assets/ffa5a495-682e-4a44-9d79-c2b965fa92fe" />
+<img width="1080" height="676" alt="BarChart" src="https://github.com/user-attachments/assets/9457a73f-4669-4c75-a874-8049c652f1d6" />
+
 ```
 
 ---
